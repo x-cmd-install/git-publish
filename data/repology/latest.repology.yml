@@ -1,5 +1,5 @@
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -11,8 +11,21 @@
     - f4bug@amsat.org
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - vcs
+- repo: debian_12
+  subrepo: bookworm/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -24,8 +37,8 @@
     - f4bug@amsat.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: debian_13
+  subrepo: trixie/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -92,27 +105,14 @@
     - f4bug@amsat.org
   categories:
     - misc
-- repo: debian_12
-  subrepo: bookworm/main
+- repo: pardus_21
+  subrepo: main
   srcname: git-publish
   binnames:
     - git-publish
   visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1
+  version: 1.6.0
+  origversion: 1.6.0-1
   status: outdated
   maintainers:
     - f4bug@amsat.org
@@ -289,6 +289,19 @@
     - MIT
   categories:
     - Unspecified
+- repo: parrot
+  subrepo: parrot/main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - misc
 - repo: fedora_44
   subrepo: release
   srcname: git-publish
@@ -449,71 +462,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.4.3
-  origversion: 1.4.3-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - vcs
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - vcs
 - repo: pureos_landing
   subrepo: landing/main
   srcname: git-publish
@@ -527,6 +475,45 @@
     - f4bug@amsat.org
   categories:
     - vcs
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - misc
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: git-publish
