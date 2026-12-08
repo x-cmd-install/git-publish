@@ -327,6 +327,39 @@
     - git@sphalerite.org
   licenses:
     - MIT
+- repo: nix_stable_24_11
+  srcname: git-publish
+  visiblename: git-publish
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Prepare and store patch revisions as git tags
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: git-publish
+  visiblename: git-publish
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Prepare and store patch revisions as git tags
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: git-publish
+  visiblename: git-publish
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Prepare and store patch revisions as git tags
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: git-publish
   visiblename: git-publish
@@ -374,7 +407,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -387,7 +420,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -581,36 +614,3 @@
     - f4bug@amsat.org
   categories:
     - universe/misc
-- repo: nix_stable_24_11
-  srcname: git-publish
-  visiblename: git-publish
-  version: 1.8.2
-  origversion: null
-  status: newest
-  summary: Prepare and store patch revisions as git tags
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: git-publish
-  visiblename: git-publish
-  version: 1.8.2
-  origversion: null
-  status: newest
-  summary: Prepare and store patch revisions as git tags
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: git-publish
-  visiblename: git-publish
-  version: 1.8.2
-  origversion: null
-  status: newest
-  summary: Prepare and store patch revisions as git tags
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
