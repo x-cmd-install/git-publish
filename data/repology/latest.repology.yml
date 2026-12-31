@@ -1,3 +1,52 @@
+- repo: raspbian_stable
+  subrepo: main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - misc
+- repo: epel_8
+  srcname: git-publish
+  visiblename: git-publish
+  version: 1.6.1
+  origversion: 1.6.1-1.el8
+  status: outdated
+  summary: Prepare and store patch revisions as git tags
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: vaur
+  srcname: git-publish
+  binname: git-publish
+  visiblename: git-publish
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  summary: Prepare and store patch revisions as git tags
+  maintainers:
+    - quartic@aur
+  licenses:
+    - MIT
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - misc
 - repo: alt_p11
   srcname: git-publish
   binnames:
@@ -149,17 +198,6 @@
   visiblename: git-publish
   version: 1.6.1
   origversion: 1.6.1-1.el7
-  status: outdated
-  summary: Prepare and store patch revisions as git tags
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: epel_8
-  srcname: git-publish
-  visiblename: git-publish
-  version: 1.6.1
-  origversion: 1.6.1-1.el8
   status: outdated
   summary: Prepare and store patch revisions as git tags
   licenses:
@@ -382,6 +420,19 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: git-publish
+  binnames:
+    - git-publish
+  visiblename: git-publish
+  version: 1.8.1
+  origversion: 1.8.1-1build1
+  status: outdated
+  maintainers:
+    - f4bug@amsat.org
+  categories:
+    - universe/misc
 - repo: nix_unstable
   srcname: git-publish
   visiblename: git-publish
@@ -407,7 +458,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -420,7 +471,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: git-publish
   binnames:
     - git-publish
@@ -458,32 +509,6 @@
     - f4bug@amsat.org
   categories:
     - vcs
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - misc
 - repo: raspbian_testing
   subrepo: main
   srcname: git-publish
@@ -590,19 +615,6 @@
     - universe/misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
-  srcname: git-publish
-  binnames:
-    - git-publish
-  visiblename: git-publish
-  version: 1.8.1
-  origversion: 1.8.1-1build1
-  status: outdated
-  maintainers:
-    - f4bug@amsat.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
   srcname: git-publish
   binnames:
     - git-publish
